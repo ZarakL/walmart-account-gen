@@ -1,0 +1,31 @@
+# Secrets & API keys (file-based — never commit)
+*ApiKey*.txt
+apiKey.txt
+pxApiKey.txt
+aycdApiKey.txt
+clearCaptchaApiKey.txt
+tigerApiKey.txt
+heroApiKey*.txt
+
+# Account / PII / generated data
+emails*.txt
+generatedSMS*.txt
+accounts*.txt
+created_pending.txt
+mobile_*.txt
+nexa_*.txt
+*_userpass*.txt
+*_rented_ops*.txt
+walmartCA_*.txt
+
+# Runtime artifacts
+*.log
+*.out
+*.err
+*.bak
+*.json
+*.png
+__pycache__/
+*.pyc
+tls-client-win.exe
+.env
